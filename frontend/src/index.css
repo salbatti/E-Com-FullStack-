@@ -1,0 +1,25 @@
+@import "tailwindcss";
+    
+a.active hr{
+    display: block
+}
+
+
+ *{
+      font-family: "Outfit", sans-serif;    
+ }
+
+ .home-left{
+  font-family: "Noto Serif Khitan Small Script", serif;
+ }
+
+ ::-webkit-scrollbar{
+    display: none;
+ }
+
+ @media(max-width:640px){
+    a.active{
+        background-color: black;
+        color: white;
+    }
+ }
